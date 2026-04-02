@@ -1,0 +1,21 @@
+{
+  "name": "coolvisit-files",
+  "version": "1.0.0",
+  "description": "Static image and video assets for CDN delivery via npm and unpkg.",
+  "files": [
+    "imgs",
+    "videos",
+    "README.md"
+  ],
+  "keywords": [
+    "assets",
+    "cdn",
+    "image",
+    "mp4",
+    "unpkg",
+    "video"
+  ],
+  "author": "",
+  "license": "MIT",
+  "private": false
+}
